@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111111"><meta name="description" content="Simulador educativo GatisBank Mobile">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./styles.css">
+<title>GatisBank Mobile</title>
+</head>
+<body>
+<main class="app">
+<header class="top"><div class="brand"><span>🐈‍⬛</span><div><b>GatisBank</b><small>MOBILE · DEMO</small></div></div><button id="theme" aria-label="Cambiar tema">☼</button></header>
+<section class="welcome"><small>BIENVENIDO A TU BANCA DE PRUEBA</small><h1>Hola, Mackenzie 👋</h1><p>Un espacio educativo. No maneja dinero real.</p></section>
+<section class="balance"><div class="line"><span>Saldo de demostración</span><button id="hide">Ocultar</button></div><h2 id="amount">Bs 1.250,00</h2><small>Cuenta ficticia · GatisBank</small></section>
+<h3>Accesos rápidos</h3><section class="actions"><button data-action="transfer">↗<small>Transferir</small></button><button data-action="topup">＋<small>Recargar</small></button><button data-action="qr">▦<small>QR demo</small></button><button data-action="history">↻<small>Movimientos</small></button></section>
+<section class="activity"><div class="line"><h3>Actividad reciente</h3><small>SIMULADA</small></div><div id="history"><p>Aún no hay movimientos.</p></div></section>
+<nav><button class="selected">⌂<small>Inicio</small></button><button data-action="card">▣<small>Tarjeta</small></button><button data-action="profile">☺<small>Perfil</small></button></nav>
+</main><div id="toast" role="status"></div><script src="./app.js"></script>
+</body></html>
